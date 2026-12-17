@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presupuesto municipal 2027</title>
+<meta name="claude:search" content="Explicación ciudadana del proyecto de presupuesto 2027 de la Municipalidad de General José de San Martín: de dónde viene el dinero, en qué se gasta, gráficos de barras y cuadrículas de 100 cuadros, comparaciones y un explorador con todas las partidas. Estilo de boletín económico, sobrio, con tipografía serif y un verde azulado profundo. También sirve como presupuesto participativo o portal de transparencia fiscal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8ecec);--mut:light-dark(#5a6168,#9aa6a8);
+--rule:light-dark(#dcdfe2,#26343a);--soft:light-dark(#f2f5f5,#142024);--teal:light-dark(#0b5d63,#4fb3ad);
+--bar:light-dark(#0b5d63,#3fa39d);--bar2:light-dark(#9cc9c6,#1f5a5c);
+--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s4:light-dark(#f2a600,#d28e05);
+--s5:light-dark(#ee7fac,#e24d8b);--s6:light-dark(#008a17,#0aac23);--s7:light-dark(#6a4ce2,#9887ef);--s8:light-dark(#ec4647,#eb6263);
+--empty:light-dark(#e7eaec,#1c2a2f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:12px}h3{font-size:21px;margin:0 0 10px}
+p{margin:0 0 14px;max-width:68ch}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header.top{border-bottom:1px solid var(--rule)}
+header.top .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:14px;font-size:14px;color:var(--mut)}
+nav.scroll{display:flex;gap:4px;white-space:nowrap;border-bottom:1px solid var(--rule);background:var(--bg)}
+nav.scroll a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:12px 12px;min-height:44px;display:inline-flex;align-items:center}
+nav.scroll a:hover,nav.scroll a:focus-visible{color:var(--teal);text-decoration:underline}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+section{padding:56px 0;border-bottom:1px solid var(--rule)}
+section.alt{background:var(--soft)}
+.lead{font-size:18px;color:var(--mut)}
+.hero{padding:44px 0 56px}
+.hero .g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+@media(max-width:820px){.hero .g,.two{grid-template-columns:minmax(0,1fr)!important}}
+.kfig{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin-top:28px;border-top:1px solid var(--rule)}
+.kfig div{padding:14px 16px 14px 0;border-bottom:1px solid var(--rule)}
+.kfig b{display:block;font:400 clamp(26px,3vw,34px)/1.1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.kfig span{font-size:14px;color:var(--mut)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+.waf{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;max-width:440px;aspect-ratio:1}
+.waf i{border-radius:3px;background:var(--empty)}
+.leg{list-style:none;padding:0;margin:18px 0 0;max-width:520px}
+.leg li{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.leg li i{width:14px;height:14px;border-radius:3px;align-self:center}
+.leg li b{font-weight:600;font-variant-numeric:tabular-nums}
+.leg li small{grid-column:2/4;color:var(--mut);font-size:13px;margin-top:-4px}
+.bars{list-style:none;padding:0;margin:0}
+.bars li{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 7.5em;gap:12px;align-items:center;padding:6px 0;font-size:15px}
+.bars li .t{display:block;height:18px;background:transparent;position:relative}
+.bars li .t i{display:block;height:100%;background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bars li .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:500}
+.bars li .n small{display:block;color:var(--mut);font-size:13px}
+@media(max-width:600px){.bars li{grid-template-columns:minmax(0,1fr) auto}.bars li .t{grid-column:1/3;order:3;height:12px}}
+.note{font-size:13px;color:var(--mut)}
+.cmp{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.cmp article{border-top:2px solid var(--ink);padding-top:12px}
+.cmp article p{font-size:15px}
+.pair div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;font-size:14px;margin:8px 0}
+.pair .t{grid-column:1/3;height:14px}.pair .t i{display:block;height:100%;border-radius:0 4px 4px 0;background:var(--bar)}
+.pair div:nth-child(2) .t i{background:var(--s2)}
+.pair b{font-variant-numeric:tabular-nums;font-weight:600}
+.stack100{display:flex;height:40px;gap:2px;margin:10px 0 6px}
+.stack100 i{display:block;height:100%}
+.stack100 i:first-child{border-radius:4px 0 0 4px}.stack100 i:last-child{border-radius:0 4px 4px 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+button,input{font:inherit;color:inherit}
+.tabs button{min-height:44px;padding:0 18px;border:1px solid var(--rule);background:var(--bg);border-radius:6px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+:root[data-theme=dark] .tabs button[aria-selected=true]{color:#06191b}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tabs button[aria-selected=true]{color:#06191b}}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+input[type=search]{font-size:16px;min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);width:min(100%,420px)}
+.tree{margin-top:14px;border-top:1px solid var(--rule)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(60px,22%) 8.5em 4em;gap:10px;align-items:center;border-bottom:1px solid var(--rule);min-height:44px;padding:4px 0;font-size:15px}
+.row .nm{display:flex;gap:6px;align-items:center}
+.row button.tg{flex:none;width:32px;height:32px;border:0;background:none;cursor:pointer;border-radius:4px;font-size:13px;color:var(--mut)}
+.row button.tg:hover{background:var(--soft)}
+.row .sp{flex:none;width:32px}
+.row .t{height:10px}.row .t i{display:block;height:100%;background:var(--bar2);border-radius:0 3px 3px 0;min-width:1px}
+.row .v,.row .p{text-align:right;font-variant-numeric:tabular-nums}
+.row .p{color:var(--mut);font-size:14px}
+.row.l0{font-weight:700}.row.l1{font-weight:600}
+.row mark{background:light-dark(#ffe9a8,#5a4a10);color:inherit}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) auto;font-size:14px}.row .t{display:none}.row .p{display:none}}
+dl.gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:4px 40px;margin:0}
+dl.gl div{padding:12px 0;border-bottom:1px solid var(--rule)}
+dl.gl dt{font-weight:600}dl.gl dd{margin:4px 0 0;color:var(--mut);font-size:15px}
+ol.notes li{margin-bottom:10px;max-width:80ch}
+footer{padding:32px 0 48px;font-size:14px;color:var(--mut)}
+#tip{position:fixed;pointer-events:none;z-index:20;background:var(--ink);color:var(--bg);font-size:13px;padding:8px 10px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .1s;line-height:1.35}
+#tip b{display:block;font-weight:600}
+.days{display:flex;flex-wrap:wrap;gap:2px;max-width:640px;margin:14px 0 8px}
+.days i{width:calc((100% - 2px*36)/37);aspect-ratio:1;background:var(--empty);border-radius:2px}
+.days i.on{background:var(--teal)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w"><span>Municipalidad de General José de San Martín · Proyecto de presupuesto, ejercicio 2027</span><span>Cifras en pesos corrientes · M = millones</span></div></header>
+<nav class="scroll" aria-label="Secciones"><div class="w" style="display:flex;gap:4px">
+<a href="#resumen">Resumen</a><a href="#ingresos">De dónde viene</a><a href="#gastos">A dónde va</a><a href="#detalle">En detalle</a><a href="#ranking">Las partidas más grandes</a><a href="#comparaciones">Para dimensionar</a><a href="#explorador">Todas las partidas</a><a href="#glosario">Glosario</a><a href="#notas">Notas</a>
+</div></nav>
+
+<section class="hero" id="resumen"><div class="w g">
+<div>
+<h1>El municipio prevé manejar $24.015 millones en 2027, y 92 de cada 100 pesos llegan de la Provincia</h1>
+<p class="lead" style="margin-top:18px">El proyecto de presupuesto está equilibrado: lo que se espera recibir es exactamente lo que se planea gastar, sin pedir préstamos. Más de cuatro de cada diez pesos se destinan a pagar sueldos y casi dos a ayuda social.</p>
+<div class="kfig">
+<div><b>$24.015 M</b><span>presupuesto total (ingresos = gastos)</span></div>
+<div><b>92,0 %</b><span>llega de la Provincia (coparticipación y aportes)</span></div>
+<div><b>6,5 %</b><span>lo recauda el propio municipio</span></div>
+<div><b>41,6 %</b><span>se va en sueldos del personal</span></div>
+<div><b>18,8 %</b><span>ayuda social y transferencias</span></div>
+<div><b>$65,8 M</b><span>gasto promedio por día del año</span></div>
+</div>
+</div>
+<div>
+<h3>De dónde viene cada $100</h3>
+<div class="waf" id="wafR" role="img" aria-label="Cuadrícula de 100 cuadros: 92 provienen de la Provincia, 7 de recaudación propia y 1 de convenios"></div>
+<ul class="leg" id="legR"></ul>
+</div>
+</div></section>
+
+<section class="alt" id="ingresos"><div class="w">
+<h2>De dónde viene el dinero: casi todo depende de la coparticipación provincial</h2>
+<p>El municipio espera recibir <b>$22.000 M</b> del Fondo de Participación (la parte de los impuestos provinciales y nacionales que la Provincia reparte a los municipios) y otros <b>$100 M</b> en aportes provinciales. Lo que cobra por su cuenta —impuestos, tasas, derechos, patentes y otros ingresos— suma <b>$1.565,6 M</b>.</p>
+<div class="stack100" id="stackR" role="img" aria-label="Barra 100%: Provincia 92%, recaudación propia 6,5%, convenios 1,4%"></div>
+<p class="note" id="stackRl"></p>
+
+<div class="two" style="margin-top:36px">
+<div>
+<h3>La recaudación propia alcanzaría para cubrir solo 24 días de gastos</h3>
+<p>Si el municipio dependiera solo de lo que recauda, con $1.565,6 M podría sostener su gasto promedio ($65,8 M por día) durante unas tres semanas y media. El resto del año se financia con fondos provinciales.</p>
+<div class="days" id="days" role="img" aria-label="365 cuadros, uno por día del año; 24 están resaltados"></div>
+<p class="note">Cada cuadro es un día del año. Resaltados: los días que cubriría la recaudación propia.</p>
+</div>
+<div>
+<h3>Qué compone la recaudación propia ($1.565,6 M)</h3>
+<ul class="bars" id="barsPropia"></ul>
+<p class="note">“Deudas de años anteriores” suma los gravámenes atrasados de impuestos, derechos, patentes y tasas. “Multas e infracciones” suma multas, recargos e infracciones.</p>
+</div>
+</div>
+</div></section>
+
+<section id="gastos"><div class="w">
+<h2>A dónde va: sueldos y ayuda social se llevan seis de cada diez pesos</h2>
+<p>El presupuesto de gastos se organiza por el tipo de gasto (sueldos, insumos, servicios, obras…). Lo agrupamos en ocho rubros fáciles de leer; el detalle completo está más abajo.</p>
+<div class="two" style="margin-top:20px;align-items:start">
+<div><div class="waf" id="wafG" role="img" aria-label="Cuadrícula de 100 cuadros con la distribución del gasto por rubro"></div></div>
+<div><h3>De cada $100 que se gastan</h3><ul class="leg" id="legG" style="margin-top:0"></ul></div>
+</div>
+<h3 style="margin-top:40px">Gasto corriente, de capital y otros</h3>
+<p>El <b>83,5 %</b> es gasto corriente (lo que hace falta para funcionar todos los días); el <b>13,2 %</b> es gasto de capital (obras, máquinas y equipos, e inversiones); el <b>3,0 %</b> paga deudas y devoluciones, y el <b>0,3 %</b> son convenios especiales.</p>
+<div class="stack100" id="stackE" role="img" aria-label="Barra 100%: corriente 83,5%, capital 13,2%, otras 3%, convenios 0,3%"></div>
+<p class="note" id="stackEl"></p>
+</div></section>
+
+<section class="alt" id="detalle"><div class="w">
+<h2>Cada rubro en detalle</h2>
+<p>Las barras de cada bloque usan la misma escala dentro del bloque. Pasá el cursor (o tocá) sobre una barra para ver el monto y su peso en el total.</p>
+<div class="two" style="margin-top:28px">
+<div><h3>Sueldos del personal · $9.998,4 M</h3><p class="note">Incluye remuneraciones, aportes patronales y aguinaldo. La planta permanente suma $5.764,1 M y el personal temporario (contratados y jornalizados) $4.122,9 M.</p><ul class="bars" id="bPers"></ul></div>
+<div><h3>Ayuda social y transferencias · $4.525,6 M</h3><p class="note">Casi todo es acción social directa a personas ($4.378,1 M). El Programa PTCM figura como remuneraciones dentro de acción social.</p><ul class="bars" id="bSoc"></ul></div>
+</div>
+<div class="two" style="margin-top:44px">
+<div><h3>Insumos y combustibles · $2.882,2 M</h3><p class="note">Dos de cada tres pesos de este rubro son combustible y lubricantes.</p><ul class="bars" id="bIns"></ul></div>
+<div><h3>Obras y equipamiento · $2.674,9 M</h3><p class="note">El enripiado y mantenimiento de calles es la obra más grande: más de un tercio del rubro.</p><ul class="bars" id="bObr"></ul></div>
+</div>
+<div class="two" style="margin-top:44px">
+<div><h3>Servicios contratados · $1.799,8 M</h3><p class="note">Sin contar cultura y eventos, que se muestran aparte.</p><ul class="bars" id="bSer"></ul></div>
+<div><h3>Cultura, eventos y carnaval · $909,1 M</h3><p class="note">Incluye $65 M de convenios especiales (Anexo I): aporte al Carnaval, Fondo de Cultura y bolsines navideños.</p><ul class="bars" id="bCul"></ul>
+<h3 style="margin-top:36px">Deuda y devoluciones · $725,2 M</h3><p class="note">No hay intereses de deuda presupuestados; se amortizan deudas existentes.</p><ul class="bars" id="bDeu"></ul></div>
+</div>
+</div></section>
+
+<section id="ranking"><div class="w">
+<h2>Las 12 partidas individuales más grandes</h2>
+<p>Juntas suman <b id="rkSum"></b>, el <b id="rkPct"></b> del presupuesto. En los sueldos se muestra solo la remuneración (sin aportes ni aguinaldo), tal como figura en el documento.</p>
+<ul class="bars" id="bRank" style="margin-top:20px;max-width:1000px"></ul>
+</div></section>
+
+<section class="alt" id="comparaciones"><div class="w">
+<h2>Para dimensionar</h2>
+<p>Algunas comparaciones entre partidas del mismo presupuesto. Cada par usa su propia escala.</p>
+<div class="cmp" id="cmp" style="margin-top:24px"></div>
+</div></section>
+
+<section id="explorador"><div class="w">
+<h2>Todas las partidas, tal como figuran en el proyecto</h2>
+<p>Abrí cada rubro para ver sus sub-partidas, o buscá una palabra (por ejemplo “cementerio”, “alumbrado” o “carnaval”). El porcentaje es sobre el total de $24.015 M.</p>
+<div class="tabs" role="tablist">
+<button role="tab" id="tabG" aria-selected="true">Gastos</button>
+<button role="tab" id="tabR" aria-selected="false">Recursos</button>
+<button id="expAll">Abrir todo</button><button id="colAll">Cerrar todo</button>
+</div>
+<label for="q" class="note" style="display:block;margin-bottom:6px">Buscar partida</label>
+<input type="search" id="q" placeholder="Escribí para buscar…" autocomplete="off">
+<div class="tree" id="tree" role="tree"></div>
+</div></section>
+
+<section class="alt" id="glosario"><div class="w">
+<h2>Glosario</h2>
+<dl class="gl" id="gl"></dl>
+</div></section>
+
+<section id="notas"><div class="w">
+<h2>Notas sobre los datos</h2>
+<ol class="notes">
+<li><b>Fuente.</b> “Presupuesto GSM 2027 – Proyecto”: Cálculo de Recursos y Presupuesto de Erogaciones (clasificación económica y por objeto del gasto) de la Municipalidad de General José de San Martín, 7 páginas. Es un <b>proyecto</b>: puede modificarse durante su tratamiento en el Concejo.</li>
+<li><b>Sumas verificadas.</b> Revisamos todas las sumas del documento: cada subtotal coincide con la suma de sus partidas, y el total de recursos ($24.015.178.359,87) es igual al total de gastos.</li>
+<li><b>Dos subtotales distintos.</b> El documento muestra un subtotal de recursos de $23.668,5 M y uno de gastos de $23.950,2 M. La diferencia ($281,7 M) son las obras por convenios del Anexo I (iluminación pública y otros convenios de infraestructura): en gastos se cuentan dentro de “Trabajos públicos” y en recursos dentro de “Cuentas especiales”. Sumando las cuentas especiales, ambos totales coinciden.</li>
+<li><b>Rubros de “A dónde va”.</b> Son una agrupación nuestra para facilitar la lectura: Servicios contratados = Servicios menos “Apoyo a la cultura, deporte y turismo”; Cultura, eventos y carnaval = ese apoyo más los convenios especiales del Anexo I; Deuda y devoluciones incluye los $0,1 M de intereses bancarios y comerciales; Obras y equipamiento = toda la inversión física.</li>
+<li><b>Cifras sin explicar.</b> En la columna “Total”, junto a algunas remuneraciones, aparecen los números 420 (obrero y maestranza), 1.896 (contratados) y 1.992 (jornalizados). Podrían ser cantidades de agentes, pero el documento no lo aclara, así que no los usamos.</li>
+<li><b>Sin comparación con años anteriores.</b> El proyecto no incluye el presupuesto 2026 ni la ejecución anterior, así que no se muestran variaciones. Todos los montos son nominales, sin ajuste por inflación.</li>
+<li><b>Partidas en cero.</b> Préstamos (uso del crédito), aportes y transferencias de capital, intereses de la deuda y créditos adicionales figuran en $0: el presupuesto no prevé nuevo endeudamiento.</li>
+<li><b>Nombres.</b> Simplificamos algunos nombres y corregimos errores de tipeo del original (por ejemplo “Veinticuantro”, “Inverción”, “Transferecnias”). Los montos no se modificaron.</li>
+</ol>
+</div></section>
+<footer><div class="w">Elaboración propia a partir del proyecto de presupuesto 2027 de la Municipalidad de General José de San Martín. Página informativa, no oficial.</div></footer>
+<div id="tip" role="tooltip"></div>
+<script>
+const DATA={"r":{"n":"Recursos","v":24015178359.87,"c":[{"n":"Ingresos corrientes","v":23665603515.78,"c":[{"n":"De jurisdicción municipal (recaudación propia)","v":1565603515.78,"c":[{"n":"Tributarios","v":1358409045.3,"c":[{"n":"Impuestos","v":189752283.61,"c":[{"n":"Inmobiliario","v":138235415.54},{"n":"Mayor valor del bien libre de mejoras","v":4025463.84},{"n":"Publicidad y propaganda","v":13235745.02},{"n":"Gravámenes atrasados","v":30201245.71},{"n":"Multas y recargos","v":4054413.5}]},{"n":"Derechos","v":807980767.78,"c":[{"n":"De abasto en general","v":25135454.9},{"n":"De ocupación del dominio público","v":2005002.54},{"n":"De oficinas y sellados","v":81201444.89},{"n":"De cementerio y servicios fúnebres","v":98123457.03},{"n":"De industria y comercio","v":293432542.41},{"n":"De contraste anual de pesas y medidas","v":4020133.08},{"n":"De construcción y edificación","v":9123504.47},{"n":"De catastro","v":5907654.52},{"n":"De instalaciones eléctricas y mecánicas","v":3804654.01},{"n":"De registro de conductor","v":197824621.96},{"n":"De espectáculos públicos","v":20002020.4},{"n":"Gravámenes atrasados","v":62384632.87},{"n":"Multas y recargos","v":5015644.7}]},{"n":"Patentes","v":253116639.79,"c":[{"n":"De vehículos en general (patentamiento)","v":160534881.69},{"n":"De vendedores ambulantes","v":80131023.63},{"n":"Habilitación de remises","v":502654.21},{"n":"Gravámenes atrasados","v":8401654.41},{"n":"Multas y recargos","v":3546425.85}]},{"n":"Tasas","v":107559354.12,"c":[{"n":"De alumbrado, barrido y limpieza","v":75086387.17},{"n":"Por desinfecciones","v":950422.14},{"n":"Por contribuciones de mejoras","v":1702453.54},{"n":"Gravámenes atrasados","v":26796545.5},{"n":"Multas y recargos","v":3023545.77}]}]},{"n":"No tributarios","v":207194470.48,"c":[{"n":"Infracciones y contravenciones","v":5750147.21},{"n":"Corsos","v":181021546.54},{"n":"Intereses de plazo fijo","v":101232.23},{"n":"Otros ingresos","v":20321544.5}]}]},{"n":"De jurisdicción provincial","v":22100000000.0,"c":[{"n":"Fondo de participación (coparticipación)","v":22000000000.0},{"n":"Otros fondos y aportes no reintegrables","v":100000000.0}]}]},{"n":"Ingresos de capital","v":2871189.22,"c":[{"n":"Venta y alquiler de activos","v":2871189.22,"c":[{"n":"Tierras fiscales","v":1013487.21},{"n":"Bienes de rezago y en desuso","v":202456.32},{"n":"Locación de bienes","v":1504789.37},{"n":"Multas y recargos","v":150456.32}]}]},{"n":"Financiamiento (préstamos)","v":0.0},{"n":"Cuentas especiales (convenios)","v":346703654.87,"c":[{"n":"Iluminación pública (convenio)","v":261703654.87},{"n":"Otros convenios de obra de infraestructura provincial","v":20000000.0},{"n":"Fondo de Cultura","v":15000000.0},{"n":"Bolsines navideños","v":15000000.0},{"n":"Aporte al Carnaval","v":35000000.0}]}]},"g":{"n":"Gastos","v":24015178359.87,"c":[{"n":"Erogaciones corrientes","v":20050213998.76,"c":[{"n":"Funcionamiento","v":15524475895.11,"c":[{"n":"Gasto en personal","v":9998448883.37,"c":[{"n":"Planta permanente","v":5764079080.38,"c":[{"n":"Autoridades superiores","v":694079211.08,"c":[{"n":"Remuneraciones","v":610179526.22},{"n":"Aportes patronales","v":30508976.31},{"n":"Sueldo anual complementario (aguinaldo)","v":53390708.54}]},{"n":"Administrativos y técnicos","v":3793817763.85,"c":[{"n":"Remuneraciones","v":3335224407.78},{"n":"Aportes patronales","v":166761220.39},{"n":"Sueldo anual complementario (aguinaldo)","v":291832135.68}]},{"n":"Obrero y maestranza","v":574582850.64,"c":[{"n":"Remuneraciones","v":505127780.78},{"n":"Aportes patronales","v":25256389.04},{"n":"Sueldo anual complementario (aguinaldo)","v":44198680.82}]},{"n":"De servicio","v":415735168.12,"c":[{"n":"Remuneraciones","v":365481466.48},{"n":"Aportes patronales","v":18274073.32},{"n":"Sueldo anual complementario (aguinaldo)","v":31979628.32}]},{"n":"Asignaciones familiares","v":265727574.65},{"n":"Otras asistencias al personal","v":20136512.04}]},{"n":"Personal temporario","v":4122941644.74,"c":[{"n":"Remuneraciones contratados","v":1690015909.2},{"n":"Aportes patronales contratados","v":84500795.46},{"n":"Sueldo anual complementario contratados","v":147876392.06},{"n":"Remuneraciones jornalizados","v":2200548548.02}]},{"n":"Retirados","v":17428158.25,"c":[{"n":"Remuneraciones","v":15321457.8},{"n":"Aportes patronales","v":766072.89},{"n":"Sueldo anual complementario","v":1340627.56}]},{"n":"Bloques del Concejo","v":94000000.0}]},{"n":"Bienes de consumo","v":2882171289.58,"c":[{"n":"Productos alimenticios","v":352651429.51,"c":[{"n":"Alimento para personas","v":351531297.3},{"n":"Alimento para animales","v":1120132.21}]},{"n":"Textiles y vestuario","v":29136966.22,"c":[{"n":"Uniformes del personal","v":23012321.12},{"n":"Hilados y telas","v":6124645.1}]},{"n":"Cartón, papel e impresos","v":45541150.61,"c":[{"n":"Papel de escritorio y cartón","v":9205321.42},{"n":"Papel para computadora, resmas","v":30325782.54},{"n":"Libros, revistas y periódicos","v":6010046.65}]},{"n":"Cuero y caucho (cubiertas)","v":130588178.52,"c":[{"n":"Artículos de cuero","v":3015668.5},{"n":"Artículos de caucho","v":2013654.21},{"n":"Cubiertas y cámaras corralón","v":68012390.07},{"n":"Cubiertas y cámaras otras dependencias","v":57546465.74}]},{"n":"Productos químicos","v":158058759.38,"c":[{"n":"Compuestos químicos","v":30247895.1},{"n":"Productos farmacéuticos y medicinales","v":6950544.85},{"n":"Abonos y fertilizantes","v":1005321.87},{"n":"Insecticidas, fumigantes y otros","v":4645785.01},{"n":"Cartuchos y tóner","v":14112816.48},{"n":"Productos plásticos","v":40532078.62},{"n":"Insumos oficina de automotor","v":60564317.45}]},{"n":"Minerales no metálicos","v":5610811.49,"c":[{"n":"Productos de vidrio","v":1500123.74},{"n":"Productos de loza y porcelana","v":1500452.21},{"n":"Productos de cemento, asbesto y yeso","v":2610235.54}]},{"n":"Productos metálicos","v":41298074.83,"c":[{"n":"Productos ferrosos","v":10801382.36},{"n":"Estructuras metálicas acabadas","v":5462145.4},{"n":"Herramientas menores","v":25034547.07}]},{"n":"Minerales","v":7554486.21,"c":[{"n":"Piedra, arcilla y arena","v":4364844.0},{"n":"Gas envasado","v":3189642.21}]},{"n":"Otros bienes de consumo","v":210872125.66,"c":[{"n":"Elementos de limpieza e higiene","v":102246324.77},{"n":"Útiles de escritorio, oficina y enseñanza","v":35363575.2},{"n":"Materiales eléctricos","v":25001324.45},{"n":"Útiles de cocina y comedor","v":7645415.83},{"n":"Repuestos y accesorios varios","v":40615485.41}]},{"n":"Combustibles y lubricantes","v":1900859307.16}]},{"n":"Servicios","v":2643855722.16,"c":[{"n":"Servicios básicos","v":129024399.29,"c":[{"n":"Energía eléctrica","v":75000000.0},{"n":"Agua","v":4001254.65},{"n":"Teléfono","v":5023144.64},{"n":"Correo, internet, sistemas","v":45000000.0}]},{"n":"Alquileres","v":206049290.75,"c":[{"n":"Edificios y locales","v":60231762.77},{"n":"Maquinarias y equipos","v":12505319.37},{"n":"Equipos de computación","v":2018345.4},{"n":"Equipos de sonido","v":89220175.59},{"n":"Alojamiento","v":21999020.19},{"n":"Otros alquileres","v":20074667.43}]},{"n":"Conservación y reparaciones","v":343989469.26,"c":[{"n":"Edificios","v":34217790.55},{"n":"Vehículos municipales","v":84010234.14},{"n":"Máquinas y equipos del corralón","v":225761444.57}]},{"n":"Honorarios y retribuciones a terceros","v":739267918.08,"c":[{"n":"Retribuciones a entidades del sector público","v":911121.54},{"n":"Servicios de locación de obras y otros","v":419427651.57},{"n":"Servicios de informática y sistemas","v":18222164.08},{"n":"Servicios profesionales (abogados y escribanos)","v":160540981.4},{"n":"Servicios de transporte y pasajeros","v":69134555.47},{"n":"Servicios varios","v":71031444.02}]},{"n":"Difusión de actos de gobierno","v":132674970.97,"c":[{"n":"Escrita","v":42648004.87},{"n":"Radial","v":15001321.56},{"n":"Televisiva y digital","v":75025644.54}]},{"n":"Viáticos y movilidad","v":7006458.27,"c":[{"n":"Viáticos","v":3505211.02},{"n":"Pasajes y movilidad","v":3501247.25}]},{"n":"Impuestos, derechos y tasas","v":1025669.04,"c":[{"n":"Impuestos","v":501123.54},{"n":"Tasas y derechos","v":524545.5}]},{"n":"Procesos litigiosos","v":12596831.82,"c":[{"n":"Por sentencias judiciales","v":2504561.21},{"n":"Indemnizaciones s/ sentencia","v":2517892.6},{"n":"Gastos judiciales","v":2547554.8},{"n":"Honorarios judiciales","v":2514578.21},{"n":"Arreglos o convenios extrajudiciales","v":2512245.0}]},{"n":"Cortesía y homenajes","v":59005648.09,"c":[{"n":"Gastos de agasajos y ceremonias","v":59005648.09}]},{"n":"Seguros y gastos bancarios","v":169123963.83,"c":[{"n":"Seguros de vehículos y maquinarias","v":90123453.2},{"n":"Comisiones y gastos bancarios","v":11555121.27},{"n":"Seguros de vida del personal municipal","v":67445389.36}]},{"n":"Apoyo a la cultura, deporte y turismo","v":844091102.76,"c":[{"n":"Carnavales","v":507321555.4},{"n":"Actos patrios","v":45222324.47},{"n":"Semana de las Esculturas","v":125525463.21},{"n":"Eco Arte y actividades juveniles","v":20466321.5},{"n":"Estudiantina y otras actividades estudiantiles","v":20222313.77},{"n":"Otros eventos","v":125333124.41}]}]}]},{"n":"Intereses","v":100159.41,"c":[{"n":"Intereses bancarios","v":50034.21},{"n":"Intereses comerciales","v":50125.2}]},{"n":"Transferencias corrientes","v":4525637944.24,"c":[{"n":"A organismos de la Nación","v":14000000.0,"c":[{"n":"A universidades","v":12000000.0},{"n":"A otros organismos nacionales","v":2000000.0}]},{"n":"A organismos de la Provincia","v":56403183.32,"c":[{"n":"A instituciones educativas","v":40031546.41},{"n":"A organismos provinciales","v":12331214.54},{"n":"A instituciones EPJA","v":4040422.37}]},{"n":"Al sector privado","v":4455234760.92,"c":[{"n":"Acción social directa","v":4378129397.45,"c":[{"n":"Asistencia alimentaria","v":2001465123.47},{"n":"Remuneraciones Programa PTCM","v":1255005547.54},{"n":"Por problemas de salud","v":400000000.0},{"n":"Otras asistencias","v":301111325.5},{"n":"Medicamentos","v":200000000.0},{"n":"Servicios fúnebres","v":100000000.0},{"n":"Alquileres","v":80046756.4},{"n":"Elementos de trabajo","v":40500644.54}]},{"n":"Instituciones sociales, culturales y sin fines de lucro","v":67105363.47,"c":[{"n":"Deportivas, recreativas y culturales","v":35645078.09},{"n":"Otras educativas y de salud","v":25575642.21},{"n":"Otras sin fines de lucro","v":5884643.17}]},{"n":"Políticas de género","v":10000000.0,"c":[{"n":"Formación, educación y asistencia infantil y familiar","v":5000000.0},{"n":"Programa de fortalecimiento de emprendedurismo","v":5000000.0}]}]}]}]},{"n":"Erogaciones de capital","v":3174906200.33,"c":[{"n":"Inversión física","v":2674906200.33,"c":[{"n":"Bienes de capital","v":642682408.48,"c":[{"n":"Maquinarias y equipos","v":605376368.75,"c":[{"n":"Maquinaria y equipos corralón","v":500000000.0},{"n":"Equipos de transporte, tracción y elevación","v":5543214.45},{"n":"Equipos de comunicación","v":7500000.0},{"n":"Equipos de computación","v":35000000.0},{"n":"Equipos de oficina y muebles","v":35000000.0},{"n":"Herramientas y repuestos mayores","v":22333154.3}]},{"n":"Terrenos","v":35465445.65},{"n":"Edificios e instalaciones","v":920123.21},{"n":"Equipos de seguridad","v":920470.87}]},{"n":"Trabajos públicos (obras)","v":2032223791.85,"c":[{"n":"Obras ejecutadas por administración","v":1655520011.67,"c":[{"n":"Enripiado y mantenimiento de calles","v":1000544694.5},{"n":"Pavimento urbano, bacheo y sellado","v":200000000.0},{"n":"Ampliación y refacción alumbrado público","v":120136444.14},{"n":"Alcantarillado, desagües pluviales","v":101333463.2},{"n":"Obras públicas varias","v":82354666.45},{"n":"Mejoramiento Paseo Municipal Laguna El Tigre","v":55660134.56},{"n":"Construcción y remodelación de plazas y paseos","v":55136044.21},{"n":"Construcción y refacción cementerio municipal","v":40354564.61}]},{"n":"Obras ejecutadas por terceros","v":95000125.31},{"n":"Obras por convenios provinciales y nacionales (Anexo I)","v":281703654.87,"c":[{"n":"Iluminación pública","v":261703654.87},{"n":"Otros convenios de infraestructura provincial","v":20000000.0}]}]}]},{"n":"Inversión financiera","v":500000000.0,"c":[{"n":"Plazos fijos","v":250000000.0},{"n":"Otras inversiones","v":250000000.0}]}]},{"n":"Otras erogaciones","v":725058160.78,"c":[{"n":"Deuda pública (amortización)","v":716035404.15,"c":[{"n":"Haberes y asignaciones pendientes","v":538122312.85},{"n":"Con proveedores y contratistas","v":160846423.21},{"n":"Deuda FSP ATP Chaco","v":15012959.68},{"n":"Con el Gobierno Provincial","v":1052143.2},{"n":"Deudas con el InSSSeP","v":1001565.21}]},{"n":"Intereses y gastos de la deuda","v":0.0},{"n":"Devoluciones de impuestos y otros","v":7517101.09,"c":[{"n":"Devoluciones de impuestos","v":4652344.54},{"n":"Otras deudas","v":2864756.55}]},{"n":"Presupuesto participativo","v":1505655.54}]},{"n":"Convenios especiales (Anexo I)","v":65000000.0,"c":[{"n":"Aporte al Carnaval","v":35000000.0},{"n":"Fondo de Cultura","v":15000000.0},{"n":"Bolsines navideños","v":15000000.0}]}]}};
+{
+const TOT=24015178359.87;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nf1=new Intl.NumberFormat('es-AR',{minimumFractionDigits:1,maximumFractionDigits:1});
+const nf2=new Intl.NumberFormat('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const M=v=>'$ '+nf1.format(v/1e6)+' M';
+const P=v=>{const p=v/TOT*100;return (p<0.1&&p>0?'< 0,1':nf1.format(p))+' %'};
+const full=v=>'$ '+nf2.format(v);
+const tipAttr=(n,v,extra)=>`data-tip="${esc(n)}" data-v="${v}"${extra?` data-x="${esc(extra)}"`:''}`;
+
+// waffles
+function waffle(id,legId,items){
+  const raw=items.map(x=>x.v/TOT*100),fl=raw.map(Math.floor);let rest=100-fl.reduce((a,b)=>a+b,0);
+  raw.map((r,i)=>[r-fl[i],i]).sort((a,b)=>b[0]-a[0]).slice(0,rest).forEach(([,i])=>fl[i]++);
+  let cells='';items.forEach((x,i)=>{for(let k=0;k<fl[i];k++)cells+=`<i style="background:var(--s${x.s})" ${tipAttr(x.n,x.v)}></i>`});
+  document.getElementById(id).innerHTML=cells;
+  document.getElementById(legId).innerHTML=items.map(x=>`<li ${tipAttr(x.n,x.v)}><i style="background:var(--s${x.s})"></i><span>${esc(x.n)}</span><b>$${nf1.format(x.v/TOT*100)}</b><small>${M(x.v)}${x.d?' · '+esc(x.d):''}</small></li>`).join('');
+}
+const REC=[{n:'Provincia (coparticipación y aportes)',v:22100000000,s:1,d:'Fondo de Participación $22.000 M + otros aportes $100 M'},
+{n:'Recaudación propia del municipio',v:1565603515.78,s:2,d:'impuestos, tasas, derechos, patentes y otros'},
+{n:'Convenios provinciales y nacionales',v:346703654.87,s:3,d:'iluminación pública, cultura, carnaval, bolsines'},
+{n:'Venta y alquiler de bienes municipales',v:2871189.22,s:4,d:'tierras fiscales, rezagos, locaciones'}];
+const GAS=[{n:'Sueldos del personal',v:9998448883.37,s:1,d:'planta permanente, temporarios, Concejo'},
+{n:'Ayuda social y transferencias',v:4525637944.24,s:2,d:'asistencia alimentaria, PTCM, salud, instituciones'},
+{n:'Insumos y combustibles',v:2882171289.58,s:3,d:'combustible, alimentos, limpieza, repuestos'},
+{n:'Obras y equipamiento',v:2674906200.33,s:4,d:'calles, alumbrado, desagües, máquinas'},
+{n:'Servicios contratados',v:1799764619.40,s:5,d:'locaciones, honorarios, reparaciones, alquileres'},
+{n:'Cultura, eventos y carnaval',v:909091102.76,s:6,d:'carnavales, esculturas, actos, convenios'},
+{n:'Deuda y devoluciones',v:725158320.19,s:7,d:'haberes adeudados, proveedores'},
+{n:'Plazos fijos e inversiones',v:500000000,s:8,d:'inversión financiera'}];
+waffle('wafR','legR',REC);waffle('wafG','legG',GAS);
+
+function stack(id,lid,items){
+  document.getElementById(id).innerHTML=items.map(x=>`<i style="flex:${x.v} 1 0;min-width:3px;background:var(--s${x.s})" ${tipAttr(x.n,x.v)}></i>`).join('');
+  document.getElementById(lid).innerHTML=items.map(x=>`<span style="display:inline-flex;gap:6px;align-items:center;margin-right:16px"><i style="width:12px;height:12px;border-radius:3px;background:var(--s${x.s});display:inline-block"></i>${esc(x.n)} ${nf1.format(x.v/TOT*100)} %</span>`).join('');
+}
+stack('stackR','stackRl',REC);
+stack('stackE','stackEl',[{n:'Gasto corriente',v:20050213998.76,s:1},{n:'Gasto de capital',v:3174906200.33,s:4},{n:'Deuda y otras erogaciones',v:725058160.78,s:7},{n:'Convenios especiales',v:65000000,s:6}]);
+
+document.getElementById('days').innerHTML=Array.from({length:365},(_,i)=>`<i class="${i<24?'on':''}"></i>`).join('');
+
+function bars(id,rows,opt={}){
+  const mx=Math.max(...rows.map(r=>r[1]));
+  document.getElementById(id).innerHTML=rows.map(([n,v,sub])=>`<li ${tipAttr(n,v,sub)}><span class="n">${esc(n)}${sub&&opt.sub?`<small>${esc(sub)}</small>`:''}</span><span class="t"><i style="width:${v/mx*100}%"></i></span><span class="v">${M(v)}</span></li>`).join('');
+}
+const prop=[['Industria y comercio',293432542.41],['Registro de conductor (licencias)',197824621.96],['Corsos',181021546.54],['Patentes de vehículos',160534881.69],['Impuesto inmobiliario',138235415.54],['Deudas de años anteriores',127784078.49],['Cementerio y servicios fúnebres',98123457.03],['Oficinas y sellados',81201444.89],['Vendedores ambulantes',80131023.63],['Alumbrado, barrido y limpieza',75086387.17],['Abasto',25135454.90],['Multas e infracciones',21390176.03],['Otros ingresos',20321544.50],['Espectáculos públicos',20002020.40],['Publicidad y propaganda',13235745.02],['Resto (construcción, catastro, etc.)',32143174.58]];
+bars('barsPropia',prop);
+bars('bPers',[['Administrativos y técnicos',3793817763.85,'planta permanente'],['Jornalizados',2200548548.02,'temporario'],['Contratados',1922393096.72,'temporario'],['Autoridades superiores',694079211.08,'planta permanente'],['Obrero y maestranza',574582850.64,'planta permanente'],['De servicio',415735168.12,'planta permanente'],['Asignaciones familiares',265727574.65],['Bloques del Concejo',94000000],['Otras asistencias al personal',20136512.04],['Retirados',17428158.25]]);
+bars('bSoc',[['Asistencia alimentaria',2001465123.47],['Programa PTCM (remuneraciones)',1255005547.54],['Ayuda por problemas de salud',400000000],['Otras asistencias',301111325.50],['Medicamentos',200000000],['Servicios fúnebres',100000000],['Ayuda para alquileres',80046756.40],['Instituciones sin fines de lucro',67105363.47,'deportivas, culturales, educativas, de salud'],['Organismos provinciales y escuelas',56403183.32],['Elementos de trabajo',40500644.54],['Universidades y organismos nacionales',14000000],['Políticas de género',10000000]]);
+bars('bIns',[['Combustibles y lubricantes',1900859307.16],['Productos alimenticios',352651429.51],['Otros (limpieza, útiles, repuestos)',210872125.66],['Productos químicos',158058759.38],['Cubiertas y cámaras',130588178.52],['Papel e impresos',45541150.61],['Productos metálicos y herramientas',41298074.83],['Textiles y uniformes',29136966.22],['Minerales',13165297.70]]);
+bars('bObr',[['Enripiado y mantenimiento de calles',1000544694.50],['Maquinaria y equipos corralón',500000000],['Iluminación pública (convenio)',261703654.87],['Pavimento, bacheo y sellado',200000000],['Ampliación del alumbrado público',120136444.14],['Desagües pluviales',101333463.20],['Obras ejecutadas por terceros',95000125.31],['Obras públicas varias',82354666.45],['Paseo Laguna El Tigre',55660134.56],['Plazas y paseos',55136044.21],['Cementerio municipal',40354564.61],['Terrenos',35465445.65],['Computación y muebles de oficina',70000000],['Herramientas, comunicación y otros equipos',37216963.62],['Convenio de infraestructura provincial',20000000]]);
+bars('bSer',[['Locación de obras y otros servicios',419427651.57],['Reparación de máquinas del corralón',225761444.57],['Seguros y gastos bancarios',169123963.83],['Abogados y escribanos',160540981.40],['Difusión de actos de gobierno',132674970.97],['Servicios básicos (luz, agua, internet)',129024399.29],['Alquiler de equipos de sonido',89220175.59],['Reparación de vehículos',84010234.14],['Servicios varios',71031444.02],['Transporte de pasajeros',69134555.47],['Alquiler de edificios y locales',60231762.77],['Agasajos y ceremonias',59005648.09],['Otros alquileres',56597352.39],['Reparación de edificios',34217790.55],['Informática y sistemas',18222164.08],['Juicios y procesos litigiosos',12596831.82],['Viáticos, impuestos y otros',8943248.85]]);
+bars('bCul',[['Carnavales',507321555.40],['Semana de las Esculturas',125525463.21],['Otros eventos',125333124.41],['Actos patrios',45222324.47],['Aporte al Carnaval (convenio)',35000000],['Eco Arte y actividades juveniles',20466321.50],['Estudiantina y actividades estudiantiles',20222313.77],['Fondo de Cultura (convenio)',15000000],['Bolsines navideños (convenio)',15000000]]);
+bars('bDeu',[['Haberes y asignaciones pendientes',538122312.85],['Proveedores y contratistas',160846423.21],['Deuda FSP ATP Chaco',15012959.68],['Devoluciones y otras deudas',7517101.09],['Gobierno provincial e InSSSeP',2053708.41],['Presupuesto participativo',1505655.54],['Intereses bancarios y comerciales',100159.41]]);
+const rk=[['Sueldos de administrativos y técnicos',3335224407.78,'planta permanente'],['Sueldos de jornalizados',2200548548.02,'personal temporario'],['Asistencia alimentaria',2001465123.47,'acción social directa'],['Combustibles y lubricantes',1900859307.16,'bienes de consumo'],['Sueldos de contratados',1690015909.20,'personal temporario'],['Programa PTCM',1255005547.54,'remuneraciones, acción social'],['Enripiado y mantenimiento de calles',1000544694.50,'obra por administración'],['Sueldos de autoridades superiores',610179526.22,'planta permanente'],['Haberes y asignaciones adeudados',538122312.85,'amortización de deuda'],['Carnavales',507321555.40,'cultura y eventos'],['Sueldos de obrero y maestranza',505127780.78,'planta permanente'],['Maquinaria y equipos para el corralón',500000000,'bienes de capital']];
+bars('bRank',rk.map((r,i)=>[(i+1)+'. '+r[0],r[1],r[2]]),{sub:1});
+const rs=rk.reduce((a,r)=>a+r[1],0);document.getElementById('rkSum').textContent=M(rs);document.getElementById('rkPct').textContent=P(rs);
+
+const CMP=[
+{h:'El combustible cuesta más que todo lo que recauda el municipio',p:'Combustibles y lubricantes superan en un 21 % a la recaudación propia completa.',a:['Combustibles y lubricantes',1900859307.16],b:['Recaudación propia total',1565603515.78]},
+{h:'El carnaval cuesta tres veces lo que ingresa por corsos',p:'Gasto en carnavales más el aporte por convenio, frente a lo que se espera cobrar por corsos.',a:['Carnavales + aporte al Carnaval',542321555.40],b:['Ingresos por corsos',181021546.54]},
+{h:'Abogados y escribanos: 13 veces lo previsto para juicios',p:'Servicios profesionales de abogados y escribanos frente a sentencias, indemnizaciones y gastos judiciales.',a:['Abogados y escribanos',160540981.40],b:['Juicios y procesos litigiosos',12596831.82]},
+{h:'Se invierten $250 M en plazos fijos, pero se esperan $0,1 M de intereses',p:'Los ingresos por intereses de plazo fijo previstos son muy bajos para la inversión prevista. Puede deberse a que la inversión se haga durante el año.',a:['Inversión en plazos fijos',250000000],b:['Intereses de plazo fijo esperados',101232.23]},
+{h:'Lo que se paga de sueldos adeudados equivale a casi un mes de planta permanente',p:'Haberes y asignaciones pendientes de años anteriores frente al gasto mensual promedio de planta permanente ($5.764,1 M ÷ 13, incluido aguinaldo).',a:['Haberes y asignaciones pendientes',538122312.85],b:['Un mes promedio de planta permanente',443390698.49]},
+{h:'Las calles de ripio reciben cinco veces más que el pavimento',p:'Enripiado y mantenimiento de calles frente a pavimento urbano, bacheo y sellado (la línea de pavimento por convenio figura sin monto).',a:['Enripiado y mantenimiento de calles',1000544694.50],b:['Pavimento, bacheo y sellado',200000000]}];
+document.getElementById('cmp').innerHTML=CMP.map(c=>{const mx=Math.max(c.a[1],c.b[1]);return `<article><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p><div class="pair">${[c.a,c.b].map(([n,v])=>`<div ${tipAttr(n,v)}><span>${esc(n)}</span><b>${M(v)}</b><span class="t"><i style="width:${Math.max(v/mx*100,0.4)}%"></i></span></div>`).join('')}</div></article>`}).join('');
+
+// explorer
+let cur='g',q='';const open=new Set();
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function match(n,qq){return norm(n.n).includes(qq)||(n.c||[]).some(c=>match(c,qq))}
+function hl(s,qq){if(!qq)return esc(s);const i=norm(s).indexOf(qq);if(i<0)return esc(s);return esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+qq.length))+'</mark>'+esc(s.slice(i+qq.length))}
+function rows(n,path,lvl,mx,qq){
+  if(qq&&!match(n,qq))return '';
+  const has=n.c&&n.c.length,isO=qq?true:open.has(path);
+  let h=`<div class="row l${Math.min(lvl,2)}" role="treeitem" aria-level="${lvl+1}"${has?` aria-expanded="${isO}"`:''} ${tipAttr(n.n,n.v)}><span class="nm" style="padding-left:${lvl*18}px">${has?`<button class="tg" data-p="${esc(path)}" aria-label="${isO?'Cerrar':'Abrir'} ${esc(n.n)}">${isO?'▼':'▶'}</button>`:'<span class="sp"></span>'}<span>${hl(n.n,qq)}</span></span><span class="t"><i style="width:${n.v/mx*100}%"></i></span><span class="v">${M(n.v)}</span><span class="p">${P(n.v)}</span></div>`;
+  if(has&&isO)h+=n.c.map((c,i)=>rows(c,path+'.'+i,lvl+1,mx,qq)).join('');
+  return h;
+}
+const tree=document.getElementById('tree');
+function draw(){const r=DATA[cur];const qq=norm(q.trim());tree.innerHTML=rows(r,cur,0,r.v,qq)||'<p class="note" style="padding:14px 0">No hay partidas con ese nombre.</p>'}
+function allPaths(n,p,f){if(n.c){f(p);n.c.forEach((c,i)=>allPaths(c,p+'.'+i,f))}}
+open.add('g');open.add('r');
+tree.addEventListener('click',e=>{const b=e.target.closest('button.tg');if(!b||q.trim())return;const p=b.dataset.p;open.has(p)?open.delete(p):open.add(p);draw();const nb=tree.querySelector(`button[data-p="${CSS.escape(p)}"]`);nb&&nb.focus()});
+const tg=document.getElementById('tabG'),tr=document.getElementById('tabR');
+function setTab(t){cur=t;tg.setAttribute('aria-selected',t==='g');tr.setAttribute('aria-selected',t==='r');draw()}
+tg.addEventListener('click',()=>setTab('g'));tr.addEventListener('click',()=>setTab('r'));
+document.getElementById('expAll').addEventListener('click',()=>{allPaths(DATA[cur],cur,p=>open.add(p));draw()});
+document.getElementById('colAll').addEventListener('click',()=>{[...open].forEach(p=>{if(p.startsWith(cur+'.'))open.delete(p)});draw()});
+document.getElementById('q').addEventListener('input',e=>{q=e.target.value;draw()});
+draw();
+addEventListener('claude:export',e=>{const out=[];const w=(n,p)=>{out.push({Partida:p+n.n,Monto:full(n.v),'% del total':P(n.v)});(n.c||[]).forEach(c=>w(c,p+n.n+' › '))};w(DATA[cur],'');e.detail.setRows('#tree',out)});
+
+const GL=[['Fondo de Participación (coparticipación)','Parte de los impuestos que recauda la Provincia (incluida la porción que le gira la Nación) que se reparte automáticamente entre los municipios según una ley.'],
+['Recaudación propia (jurisdicción municipal)','Lo que el municipio cobra directamente a vecinos y comercios: impuestos, tasas, derechos, patentes, multas y otros ingresos.'],
+['Impuesto','Tributo que se paga sin recibir un servicio específico a cambio. Ej.: impuesto inmobiliario.'],
+['Tasa','Pago por un servicio que presta el municipio. Ej.: alumbrado, barrido y limpieza.'],
+['Derecho','Pago por un permiso, trámite o uso. Ej.: licencia de conducir, habilitación comercial, cementerio.'],
+['Patente','Tributo sobre vehículos o sobre ciertas actividades, como la venta ambulante.'],
+['Gravámenes atrasados','Deudas de tributos de años anteriores que el municipio espera cobrar en 2027.'],
+['Erogaciones corrientes','Gastos para funcionar día a día: sueldos, insumos, servicios y ayudas.'],
+['Erogaciones de capital','Gastos que aumentan el patrimonio: obras, máquinas, equipos, terrenos e inversiones financieras.'],
+['Planta permanente','Empleados municipales con estabilidad en el cargo.'],
+['Personal temporario','Contratados (con contrato por tiempo determinado) y jornalizados (cobran por día trabajado).'],
+['Aportes patronales','Contribuciones a la seguridad social que paga el municipio como empleador, además del sueldo.'],
+['Sueldo anual complementario (SAC)','El aguinaldo: medio sueldo extra que se paga en dos cuotas al año.'],
+['Programa PTCM','Programa cuyas remuneraciones se registran dentro de acción social, no como personal. El documento no detalla su nombre completo.'],
+['Obras por administración','Obras que hace el propio municipio con su personal y máquinas, en lugar de contratar a una empresa.'],
+['Anexo I – Cuentas especiales','Fondos de convenios con la Provincia o la Nación que llegan con un destino fijo (iluminación, cultura, carnaval, bolsines) y solo pueden usarse para eso.'],
+['Amortización de la deuda','Pago del capital de deudas ya existentes: sueldos adeudados, proveedores y organismos.'],
+['InSSSeP','Instituto de Seguridad Social, Seguros y Préstamos de la Provincia del Chaco (obra social de los empleados públicos).'],
+['EPJA','Educación Permanente de Jóvenes y Adultos.'],
+['Presupuesto participativo','Fondos cuyo destino deciden los vecinos.']];
+document.getElementById('gl').innerHTML=GL.map(([t,d])=>`<div><dt>${esc(t)}</dt><dd>${esc(d)}</dd></div>`).join('');
+
+// tooltip
+const tip=document.getElementById('tip');
+function show(e){const el=e.target.closest('[data-tip]');if(!el){tip.style.opacity=0;return}const v=+el.dataset.v;tip.innerHTML=`<b>${esc(el.dataset.tip)}</b>${full(v)}<br>${P(v)} del presupuesto total${el.dataset.x?'<br>'+esc(el.dataset.x):''}`;tip.style.opacity=1;const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8),y=e.clientY+16+tip.offsetHeight>innerHeight?e.clientY-tip.offsetHeight-12:e.clientY+16;tip.style.left=x+'px';tip.style.top=y+'px'}
+document.addEventListener('pointermove',show);document.addEventListener('pointerdown',show);
+document.addEventListener('scroll',()=>tip.style.opacity=0,{passive:true});
+}
+</script>
+</body>
+</html>
