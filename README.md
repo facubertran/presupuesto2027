@@ -5,3 +5,5 @@ Página web que explica de forma simple el **proyecto de presupuesto 2027** de l
 - `index.html`: la web completa (un solo archivo, sin dependencias salvo Google Fonts). Abrila en cualquier navegador o publicala con GitHub Pages.
 
 Los datos se tomaron del documento “PRESUPUESTO GSM 2027 PROYECTO” (Cálculo de Recursos y Presupuesto de Erogaciones). Todas las sumas fueron verificadas; ver la sección “Notas sobre los datos” en la página.
+
+- `og.png`: imagen para la vista previa al compartir en redes (Facebook, WhatsApp, X).
